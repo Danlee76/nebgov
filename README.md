@@ -30,7 +30,7 @@ NebGov is the canonical governance framework for the Stellar ecosystem — a mod
 | Guardian Council       | M-of-N emergency pause and cancellation authority ([docs](./docs/guardian-council.md)) |
 | Gasless signaling      | Off-chain polling with on-chain result anchoring ([docs](./docs/signal-anchor.md)) |
 | Co-sponsorship         | Pool voting power across multiple token holders to meet the proposal threshold ([docs](./docs/co-sponsorship.md)) |
-| Proposer reputation    | Scales the proposal threshold from 0.5x to 2x based on past proposal outcomes ([docs](./docs/parameter-guide.md#proposer-reputation)) |
+| Proposer reputation    | Scales the proposal threshold from 0.5x to 2x based on past proposal outcomes ([docs](./docs/reputation.md)) |
 
 ---
 
@@ -41,9 +41,9 @@ NebGov is the canonical governance framework for the Stellar ecosystem — a mod
 | Package                         | Description                                                      |
 | ------------------------------- | ---------------------------------------------------------------- |
 | `contracts/guardian-council`    | M-of-N emergency guardian for governor pause and cancellation     |
-| `contracts/governor`            | Core governance contract — proposal lifecycle, voting, execution |
+| `contracts/governor`            | Core governance contract — proposal lifecycle, voting, execution ([docs](./docs/governor.md)) |
 | `contracts/timelock`            | Delayed execution controller ([docs](./docs/timelock.md))        |
-| `contracts/token-votes`         | Voting power with checkpointing and delegation                   |
+| `contracts/token-votes`         | Voting power with checkpointing and delegation ([docs](./docs/token-votes.md)) |
 | `contracts/governor-factory`    | Permissionless governor deployer ([docs](./docs/governor-factory.md)) |
 | `contracts/treasury`            | Multi-sig treasury with budget streams                           |
 | `contracts/token-votes-wrapper` | SEP-41 token wrapper that adds governance voting ([docs](./docs/token-votes-wrapper.md)) |

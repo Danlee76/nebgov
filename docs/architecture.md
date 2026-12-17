@@ -96,6 +96,8 @@ When `use_commit_reveal` is enabled, proposals created afterward run in two wind
 
 #### Proposer reputation
 
+For the scoring formula, examples, and client interfaces, see [reputation.md](./reputation.md).
+
 The governor keeps a `ProposerReputation` record per proposer address, read with `get_proposer_reputation`. The record adjusts the proposal threshold: `propose()` compares the proposer's voting power against `get_effective_threshold(proposer)`, which is the flat `proposal_threshold` multiplied by the proposer's `threshold_multiplier_bps`. Proposers with no history use 1x.
 
 The score moves at these call sites:
@@ -132,7 +134,7 @@ See [Governor Factory](./governor-factory.md) for the entrypoints, deploy parame
 - `GovernorDeployed`: A new governor stack was deployed and registered
 
 #### Wrapper Contract
-Token wrapper that enables governance participation (see [token-votes-wrapper.md](./token-votes-wrapper.md)):
+Token wrapper that enables governance participation (see [token-votes-wrapper.md](./token-votes-wrapper.md) and the [token-votes reference](./token-votes.md)):
 - Token deposits and withdrawals
 - Delegation via wrapper
 - Voting power calculation
